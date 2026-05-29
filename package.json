@@ -1,0 +1,27 @@
+{
+  "name": "@inxdays/cli",
+  "version": "1.0.4",
+  "description": "CLI for inxdays.com — frictionless reminders for AI agents",
+  "files": ["dist", "README.md"],
+  "main": "dist/index.js",
+  "bin": {
+    "inxdays": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "test": "./node_modules/.bin/tsc -p tsconfig.test.json && node --test dist/__tests__/*.js"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/inxdays/cli.git"
+  },
+  "license": "MIT",
+  "keywords": ["reminder", "notification", "sms", "cli", "ai-agent"]
+}

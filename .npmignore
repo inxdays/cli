@@ -1,0 +1,5 @@
+src/
+tsconfig*.json
+*.test.*
+node_modules/
+dist/__tests__/
